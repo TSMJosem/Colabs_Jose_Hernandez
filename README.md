@@ -1,2 +1,2 @@
-# Colabs_Jose_Hernandez
-Colabs de Sistemas de Base 2
+# Curso Sistemas de Base 2 - José Hernández
+Contenido de todo el curso
